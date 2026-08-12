@@ -22,7 +22,7 @@ DATABASE_URL = "postgresql://postgres:password@localhost/blogdb"
 # This is the CORRECT version.
 # Format: postgresql://<username>:<password>@<host>/<database_name>
 #   - postgres      -> DB username
-#   - Mumm%407783   -> password, with @ safely URL-encoded as %40
+#   - password   -> password, with @ safely URL-encoded as %40
 #   - localhost     -> host where PostgreSQL server is running
 #   - blogdb        -> name of the database to connect to
 # %40 is the URL-encoded form of "@" — this keeps the URL parser from
