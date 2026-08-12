@@ -12,13 +12,13 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 #                      table automatically by SQLAlchemy.
 
 
-# DATABASE_URL = "postgresql://postgres:Mumm@7783@localhost/blogdb"
-# ^ This is commented out because it's WRONG — the password "Mumm@7783"
+# DATABASE_URL = "postgresql://postgres:password@localhost/blogdb"
+# ^ This is commented out because it's WRONG — the password ""
 # contains a raw "@", which breaks the URL format. SQLAlchemy/psycopg2 can't
 # tell where the password ends and the hostname begins, so it misreads
 # "7783@localhost" as the hostname itself.
 
-DATABASE_URL = "postgresql://postgres:Mumm%407783@localhost/blogdb"
+DATABASE_URL = "postgresql://postgres:password@localhost/blogdb"
 # This is the CORRECT version.
 # Format: postgresql://<username>:<password>@<host>/<database_name>
 #   - postgres      -> DB username
